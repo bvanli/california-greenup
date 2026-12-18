@@ -1,6 +1,6 @@
 # When does California turn green?
 
-**Live site:** https://bvanli.github.io/california-greenup-prototype/
+**Live site:** https://bvanli.github.io/california-greenup/
 
 An interactive data story built on 26 years (2000–2025) of NASA MODIS satellite vegetation data. Most people assume plants are greenest in spring, but in California that only holds for part of the state: the coastal hills peak in March, while the Sierra Nevada doesn't green up until July, after the snow melts.
 
